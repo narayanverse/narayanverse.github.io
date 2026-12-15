@@ -270,6 +270,67 @@ section{padding:76px 0}
 @media(max-width:760px){.hero{padding:116px 0 48px}.xoxo-layout{grid-template-columns:1fr;gap:24px}.xoxo-game{max-width:440px;width:100%;margin:auto}.section-head{display:block}.section-intro{margin-top:16px}}
 @media(max-width:600px){section{padding:58px 0}.project-grid{grid-template-columns:1fr}.work-item{grid-template-columns:1fr;gap:8px}.project{min-height:0}}
 
+
+.nav-game-trigger{border:1px solid var(--lime);background:transparent;color:var(--lime);padding:9px 13px;font:inherit;font-size:10px;letter-spacing:.1em;text-transform:uppercase;cursor:pointer}
+.nav-game-trigger:hover,.game-open-btn:hover{background:var(--lime);color:#101714}
+.game-invite{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:20px;padding-bottom:8px}
+.game-invite p{color:var(--muted);font-size:13px}
+.game-open-btn{border:1px solid var(--lime);background:transparent;color:var(--lime);padding:12px 17px;font:inherit;font-size:12px;cursor:pointer}
+.game-open-btn span{margin-left:12px}
+.games-overlay{position:fixed;inset:0;z-index:100;background:rgba(5,10,8,.88);backdrop-filter:blur(12px);display:none;align-items:center;justify-content:center;padding:22px}
+.games-overlay.open{display:flex}
+.games-window{position:relative;width:min(900px,100%);max-height:min(90vh,900px);overflow:auto;background:#152019;border:1px solid var(--line);padding:clamp(24px,5vw,52px);box-shadow:0 25px 100px rgba(0,0,0,.45)}
+.games-close{position:absolute;right:18px;top:14px;border:0;background:none;color:var(--text);font-size:32px;cursor:pointer}
+.games-kicker{font-size:10px;color:var(--lime);letter-spacing:.12em;margin-bottom:15px}
+.games-window h2{font-size:clamp(32px,5vw,56px);line-height:1.04;margin:0 40px 14px 0}
+.games-lede,.game-copy{max-width:680px;color:var(--muted);font-size:14px;line-height:1.7}
+.games-choice-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:30px}
+.game-choice{position:relative;text-align:left;min-height:190px;padding:22px 18px;background:#101714;border:1px solid var(--line);color:var(--text);cursor:pointer;display:flex;flex-direction:column;gap:12px;transition:.2s}
+.game-choice:hover{border-color:var(--lime);transform:translateY(-3px)}
+.game-number{font-size:10px;color:var(--lime)}
+.game-choice b{font-size:22px;font-weight:500}
+.game-choice small{color:var(--muted);font-size:12px;line-height:1.5}
+.game-arrow{margin-top:auto;color:var(--lime);align-self:flex-end}
+.games-footnote{color:var(--muted);font-size:11px;margin-top:22px}
+.game-screen h2{margin-top:12px}
+.game-back{border:0;background:none;color:var(--lime);padding:0;margin-bottom:20px;font:inherit;font-size:12px;cursor:pointer}
+.xo-status{margin:22px 0 14px;color:var(--lime);font-size:13px}
+.xo-board{display:grid;grid-template-columns:repeat(3,minmax(70px,125px));gap:8px;justify-content:center}
+.xo-cell{aspect-ratio:1;background:#101714;border:1px solid var(--line);color:var(--lime);font:400 clamp(34px,6vw,58px) "Faraco Hand",cursive;cursor:pointer}
+.xo-cell.o{color:var(--text)}
+.xo-cell:disabled{cursor:default}
+.xo-cell.winning{background:rgba(200,241,105,.12);text-decoration:line-through;text-decoration-thickness:3px;text-decoration-color:var(--orange);border-color:var(--lime)}
+.game-actions{display:flex;justify-content:flex-end;margin-top:16px}
+.game-secondary,.game-primary{border:1px solid var(--lime);background:transparent;color:var(--lime);padding:11px 16px;font:inherit;font-size:12px;cursor:pointer}
+.game-primary{background:var(--lime);color:#101714}
+.game-primary:hover{filter:brightness(1.08)}
+.quiz-start-panel{margin-top:22px;padding:20px;border:1px solid var(--line);background:#101714}
+.quiz-start-panel p{font-size:13px;color:var(--muted)}
+.quiz-progress{display:flex;justify-content:space-between;color:var(--lime);font-size:10px;letter-spacing:.08em;margin:24px 0 9px}
+.quiz-progress-track{height:3px;background:#2b3930;margin-bottom:22px}
+.quiz-progress-track span{display:block;height:100%;width:0;background:var(--lime);transition:width .2s}
+.quiz-question{font-size:22px;font-weight:500;line-height:1.35;margin:0 0 18px}
+.quiz-options{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.quiz-option{border:1px solid var(--line);background:#101714;color:var(--text);padding:14px;text-align:left;font:inherit;font-size:13px;cursor:pointer}
+.quiz-option:hover:enabled{border-color:var(--lime)}
+.quiz-option.correct{border-color:var(--lime);background:rgba(200,241,105,.1)}
+.quiz-option.wrong{border-color:#d98b70;background:rgba(217,139,112,.08)}
+.quiz-option:disabled{cursor:default}
+.quiz-feedback{min-height:22px;color:var(--lime);font-size:12px;margin:14px 0}
+.quiz-result{margin-top:22px;padding:22px;border:1px solid var(--line);font-size:14px;line-height:1.7}
+.count-panel{margin-top:24px;padding:22px;border:1px solid var(--line);background:#101714;max-width:520px}
+.count-panel label{display:block;color:var(--lime);font-size:12px;margin-bottom:10px}
+.count-panel input{width:100%;padding:14px;background:#152019;border:1px solid var(--line);color:var(--text);font:inherit;font-size:18px;margin-bottom:14px}
+.count-feedback{font-size:12px;color:var(--muted);min-height:20px;margin-top:12px}
+.scratch-prize{margin-top:20px;max-width:520px}
+.scratch-ticket{position:relative;padding:20px;border:1px solid var(--lime);background:linear-gradient(135deg,#26372b,#101714);text-align:center;min-height:180px;display:flex;flex-direction:column;justify-content:center;overflow:hidden}
+.scratch-label{font-size:10px;letter-spacing:.13em;color:var(--lime);margin-bottom:15px}
+.scratch-cover{min-height:90px;background:repeating-linear-gradient(135deg,#aab0a3 0,#aab0a3 8px,#c6cbbf 8px,#c6cbbf 16px);color:#172019;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:10px}
+.scratch-cover span{font-size:11px;letter-spacing:.15em}
+.scratch-cover button{background:#172019;color:#e9f0df;border:0;padding:8px 12px;font:inherit;font-size:11px;cursor:pointer}
+.scratch-reward{font-size:20px;color:var(--lime);padding:15px;overflow-wrap:anywhere}
+@media(max-width:760px){.games-choice-grid{grid-template-columns:1fr}.game-choice{min-height:130px}.quiz-options{grid-template-columns:1fr}.game-invite{align-items:flex-start;flex-direction:column}.games-overlay{padding:10px}.games-window{max-height:94vh;padding:24px 18px}.games-window h2{font-size:32px}}
+
 </style>
 </head>
 <body>
@@ -279,7 +340,7 @@ section{padding:76px 0}
     <button class="menu-btn" aria-label="Toggle navigation" aria-expanded="false">MENU</button>
     <ul class="nav-links">
       <li><a href="#about">About</a></li><li><a href="#experience">Experience</a></li>
-      <li><a href="#work">Selected work</a></li><li><a class="nav-cta" href="#contact">Get in touch ↗</a></li>
+      <li><a href="#work">Selected work</a></li><li><button class="nav-game-trigger" type="button" data-open-games>Play games</button></li><li><a class="nav-cta" href="#contact">Get in touch ↗</a></li>
     </ul>
   </div>
 </header>
@@ -425,31 +486,7 @@ section{padding:76px 0}
 
 
 
-<section class="xoxo-section" id="xoxo">
- <div class="wrap xoxo-layout">
-  <div class="xoxo-intro">
-   <div class="eyebrow">A tiny break from the portfolio</div>
-   <h2>Tired of reading<br>about someone<br><span>boasting?</span></h2>
-   <p>Fair enough. Give the self promotion a rest and play a round of XOXO instead. I promise this is the most competitive thing on this page.</p>
-   <p class="xoxo-aside">You are X. I am O. I have absolutely no professional advantage here.</p>
-  </div>
-  <div class="xoxo-game">
-   <div class="xoxo-top"><span id="xoxo-status" aria-live="polite">Your move. Pick a square.</span><span class="xoxo-score">YOU <b id="xoxo-you">0</b> · ME <b id="xoxo-me">0</b></span></div>
-   <div class="xoxo-board" role="group" aria-label="Tic tac toe board">
-    <button class="xoxo-cell" type="button" aria-label="Top left"></button>
-    <button class="xoxo-cell" type="button" aria-label="Top middle"></button>
-    <button class="xoxo-cell" type="button" aria-label="Top right"></button>
-    <button class="xoxo-cell" type="button" aria-label="Middle left"></button>
-    <button class="xoxo-cell" type="button" aria-label="Center"></button>
-    <button class="xoxo-cell" type="button" aria-label="Middle right"></button>
-    <button class="xoxo-cell" type="button" aria-label="Bottom left"></button>
-    <button class="xoxo-cell" type="button" aria-label="Bottom middle"></button>
-    <button class="xoxo-cell" type="button" aria-label="Bottom right"></button>
-   </div>
-   <button class="xoxo-reset" id="xoxo-reset" type="button">Play again ↗</button>
-  </div>
- </div>
-</section>
+
 
 <section class="skills">
  <div class="wrap">
@@ -477,6 +514,7 @@ section{padding:76px 0}
    <div><b>04</b><span>Good food, good stories and the occasional Kannur Cocktail.</span></div>
   </div>
  </div>
+<div class="wrap game-invite"><p>Enough about my work. Fancy testing your luck?</p><button type="button" class="game-open-btn" data-open-games>Play games <span>↗</span></button></div>
 </section>
 
 <section class="contact" id="contact">
@@ -486,6 +524,77 @@ section{padding:76px 0}
  </div>
 </section>
 </main>
+
+<div class="games-overlay" id="games-overlay" aria-hidden="true">
+ <div class="games-window" role="dialog" aria-modal="true" aria-labelledby="games-title">
+  <button class="games-close" type="button" aria-label="Close games">×</button>
+  <div class="games-kicker">THE VERY IMPORTANT INTERVIEW PROCESS</div>
+  <div class="games-home" id="games-home">
+   <h2 id="games-title">So, you want to hire a content writer?</h2>
+   <p class="games-lede">You could read the portfolio. Or you could avoid all that effort and challenge Sambhu to a few games. He made the questions, so naturally he thinks this is a fair contest.</p>
+   <div class="games-choice-grid">
+    <button class="game-choice" type="button" data-game="xo"><span class="game-number">01</span><b>XOXO</b><small>Beat Sambhu. Or let him bring it up forever.</small><span class="game-arrow">↗</span></button>
+    <button class="game-choice" type="button" data-game="quiz"><span class="game-number">02</span><b>The five question test</b><small>Five questions. Thirty possibilities. One suspiciously confident writer.</small><span class="game-arrow">↗</span></button>
+    <button class="game-choice" type="button" data-game="count"><span class="game-number">03</span><b>Count the A's</b><small>Guess how many times the letter A appears on this website. Yes, really.</small><span class="game-arrow">↗</span></button>
+   </div>
+   <p class="games-footnote">Pick any one. There is no need to complete the entire recruitment circus.</p>
+  </div>
+  <div class="game-screen" id="game-xo" hidden>
+   <button class="game-back" type="button">← All games</button>
+   <h2>XOXO, but make it personal.</h2>
+   <p class="game-copy">You are X. Sambhu is O. Three in a row wins the round. Try not to let him update his LinkedIn headline afterwards.</p>
+   <div class="xo-status" id="xo-status" aria-live="polite">Your move. Make Sambhu nervous.</div>
+   <div class="xo-board" role="group" aria-label="Tic tac toe board">
+    <button class="xo-cell" type="button" aria-label="Top left"></button><button class="xo-cell" type="button" aria-label="Top middle"></button><button class="xo-cell" type="button" aria-label="Top right"></button>
+    <button class="xo-cell" type="button" aria-label="Middle left"></button><button class="xo-cell" type="button" aria-label="Center"></button><button class="xo-cell" type="button" aria-label="Middle right"></button>
+    <button class="xo-cell" type="button" aria-label="Bottom left"></button><button class="xo-cell" type="button" aria-label="Bottom middle"></button><button class="xo-cell" type="button" aria-label="Bottom right"></button>
+   </div>
+   <div class="game-actions"><button class="game-secondary" id="xo-reset" type="button">Rematch</button></div>
+  </div>
+  <div class="game-screen" id="game-quiz" hidden>
+   <button class="game-back" type="button">← All games</button>
+   <div class="games-kicker">THE CONTENT WRITER INTERVIEW</div>
+   <h2>How well do you know your words?</h2>
+   <p class="game-copy">You're trying to hire a content writer. Let's see how you do with five questions. There are thirty in the question bank, but only five will judge you today. Sambhu made them, so he already knows the answers. Very convenient, Sambhu.</p>
+   <div class="quiz-start-panel" id="quiz-start-panel">
+    <p>Five questions. Multiple choice. No googling, no calling a copywriter friend.</p>
+    <button class="game-primary" id="quiz-start" type="button">I accept this unfair test ↗</button>
+   </div>
+   <div id="quiz-play" hidden>
+    <div class="quiz-progress"><span id="quiz-progress-label">QUESTION 1 OF 5</span><span id="quiz-score-label">SCORE 0</span></div>
+    <div class="quiz-progress-track"><span id="quiz-progress-fill"></span></div>
+    <h3 class="quiz-question" id="quiz-question"></h3>
+    <div class="quiz-options" id="quiz-options"></div>
+    <p class="quiz-feedback" id="quiz-feedback" aria-live="polite"></p>
+    <button class="game-primary" id="quiz-next" type="button" hidden>Next question ↗</button>
+   </div>
+   <div class="quiz-result" id="quiz-result" hidden></div>
+  </div>
+  <div class="game-screen" id="game-count" hidden>
+   <button class="game-back" type="button">← All games</button>
+   <div class="games-kicker">THE FINAL AND MOST UNNECESSARY TEST</div>
+   <h2>Count the A's. Win a little something.</h2>
+   <p class="game-copy">How many times do you think the letter “A” appears in the website copy? Just the visible words, not the code. Enter a number. No commas, no letters, no elaborate mathematical explanation.</p>
+   <div class="count-panel">
+    <label for="a-guess">Your very scientific guess</label>
+    <input id="a-guess" type="number" inputmode="numeric" step="1" placeholder="Only numbers, please">
+    <button class="game-primary" id="a-submit" type="button">Lock in my guess ↗</button>
+    <p class="count-feedback" id="a-feedback" aria-live="polite"></p>
+   </div>
+   <div class="scratch-prize" id="scratch-prize" hidden>
+    <div class="scratch-ticket">
+     <div class="scratch-label">A LITTLE SOMETHING FROM SAMBHU</div>
+     <div class="scratch-cover" id="scratch-cover">
+      <span>SCRATCH HERE</span>
+      <button type="button" id="scratch-reveal">Reveal your prize</button>
+     </div>
+     <div class="scratch-reward" id="scratch-reward" hidden></div>
+    </div>
+   </div>
+  </div>
+ </div>
+</div>
+
 <footer><div class="wrap footer-inner"><span>© 2026 Sambhunarayan A S</span><span>Made with intent. And probably too many drafts.</span><a href="#home">Back to top ↑</a></div></footer>
 <script>
 const menuButton=document.querySelector('.menu-btn');
@@ -511,56 +620,122 @@ document.querySelectorAll('.ad-video-card').forEach((card)=>{
 });
 
 
-const xoxoCells=[...document.querySelectorAll('.xoxo-cell')];
-const xoxoStatus=document.getElementById('xoxo-status');
-const xoxoReset=document.getElementById('xoxo-reset');
-const xoxoYou=document.getElementById('xoxo-you');
-const xoxoMe=document.getElementById('xoxo-me');
-let xoxoBoard=Array(9).fill('');
-let xoxoLocked=false;
-let xoxoScores={you:0,me:0};
-const xoxoWins=[[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]];
-function xoxoWinner(board){
- for(const line of xoxoWins){const [a,b,c]=line;if(board[a]&&board[a]===board[b]&&board[b]===board[c])return board[a];}
- return board.every(Boolean)?'draw':null;
-}
-function xoxoPaint(){
- xoxoCells.forEach((cell,i)=>{cell.textContent=xoxoBoard[i];cell.classList.toggle('o',xoxoBoard[i]==='O');cell.disabled=!!xoxoBoard[i]||xoxoLocked;});
-}
-function xoxoFinish(result){
- xoxoLocked=true;
- if(result==='X'){xoxoScores.you++;xoxoStatus.textContent='You win. Please remain humble.';}
- else if(result==='O'){xoxoScores.me++;xoxoStatus.textContent='I win. I will be unbearable about this.';}
- else{xoxoStatus.textContent='A draw. We both talk too much.';}
- xoxoYou.textContent=xoxoScores.you;xoxoMe.textContent=xoxoScores.me;xoxoPaint();
-}
-function xoxoComputerMove(){
- const available=xoxoBoard.map((v,i)=>v?null:i).filter(v=>v!==null);
- if(!available.length)return;
- function findMove(mark){
-  for(const i of available){const test=[...xoxoBoard];test[i]=mark;if(xoxoWinner(test)===mark)return i;}
-  return null;
- }
- let move=findMove('O');
- if(move===null)move=findMove('X');
- if(move===null&&available.includes(4))move=4;
- if(move===null)move=available[Math.floor(Math.random()*available.length)];
- xoxoBoard[move]='O';
- const result=xoxoWinner(xoxoBoard);
- if(result)xoxoFinish(result);else{xoxoStatus.textContent='Your turn. Plot your revenge.';xoxoPaint();}
-}
-xoxoCells.forEach((cell,i)=>cell.addEventListener('click',()=>{
- if(xoxoLocked||xoxoBoard[i])return;
- xoxoBoard[i]='X';
- const result=xoxoWinner(xoxoBoard);
- if(result){xoxoFinish(result);return;}
- xoxoLocked=true;xoxoPaint();xoxoStatus.textContent='Thinking of a comeback…';
- window.setTimeout(()=>{xoxoLocked=false;xoxoComputerMove();},320);
+const gamesOverlay=document.getElementById('games-overlay');
+const gamesHome=document.getElementById('games-home');
+const gameScreens=[...document.querySelectorAll('.game-screen')];
+function openGames(){gamesOverlay.classList.add('open');gamesOverlay.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';showGamesHome();}
+function closeGames(){gamesOverlay.classList.remove('open');gamesOverlay.setAttribute('aria-hidden','true');document.body.style.overflow='';}
+function showGamesHome(){gamesHome.hidden=false;gameScreens.forEach(s=>s.hidden=true);}
+document.querySelectorAll('[data-open-games]').forEach(b=>b.addEventListener('click',openGames));
+document.querySelector('.games-close').addEventListener('click',closeGames);
+gamesOverlay.addEventListener('click',e=>{if(e.target===gamesOverlay)closeGames();});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&gamesOverlay.classList.contains('open'))closeGames();});
+document.querySelectorAll('[data-game]').forEach(b=>b.addEventListener('click',()=>{
+ gamesHome.hidden=true;gameScreens.forEach(s=>s.hidden=true);
+ document.getElementById('game-'+b.dataset.game).hidden=false;
+ if(b.dataset.game==='xo')resetXO();
+ if(b.dataset.game==='quiz')resetQuizIntro();
+ if(b.dataset.game==='count')resetCountGame();
 }));
-xoxoReset.addEventListener('click',()=>{
- xoxoBoard=Array(9).fill('');xoxoLocked=false;xoxoStatus.textContent='Your move. Pick a square.';xoxoPaint();
+document.querySelectorAll('.game-back').forEach(b=>b.addEventListener('click',showGamesHome));
+
+/* Game 1: Visitor is X. Sambhu is O. */
+const xoCells=[...document.querySelectorAll('.xo-cell')];
+const xoStatus=document.getElementById('xo-status');
+const xoWins=[[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]];
+let xoBoard=Array(9).fill(''),xoDone=false;
+function xoResult(board){for(const line of xoWins){const[a,b,c]=line;if(board[a]&&board[a]===board[b]&&board[b]===board[c])return{winner:board[a],line};}return board.every(Boolean)?{winner:'draw',line:[]}:null;}
+function xoPaint(){xoCells.forEach((c,i)=>{c.textContent=xoBoard[i];c.classList.toggle('o',xoBoard[i]==='O');c.disabled=xoDone||!!xoBoard[i];});}
+function xoFinish(result){
+ xoDone=true;
+ if(result.winner==='O')xoStatus.textContent="Sambhu won. You didn't. He is already drafting the caption.";
+ else if(result.winner==='X')xoStatus.textContent="You won! Sambhu is calling it a technical glitch.";
+ else xoStatus.textContent="A draw. Neither of you can put this on your CV.";
+ result.line.forEach(i=>{xoCells[i].classList.add('winning');});
+ xoPaint();
+}
+function resetXO(){xoBoard=Array(9).fill('');xoDone=false;xoCells.forEach(c=>c.classList.remove('winning'));xoStatus.textContent='Your move. Make Sambhu nervous.';xoPaint();}
+function xoComputer(){
+ const free=xoBoard.map((v,i)=>v?null:i).filter(i=>i!==null);
+ if(!free.length)return;
+ function find(mark){for(const i of free){const t=[...xoBoard];t[i]=mark;if(xoResult(t)?.winner===mark)return i;}return null;}
+ let move=find('O');if(move===null)move=find('X');if(move===null&&free.includes(4))move=4;if(move===null)move=free[Math.floor(Math.random()*free.length)];
+ xoBoard[move]='O';const result=xoResult(xoBoard);if(result)xoFinish(result);else{xoStatus.textContent='Your turn. Sambhu is overthinking.';xoPaint();}
+}
+xoCells.forEach((c,i)=>c.addEventListener('click',()=>{if(xoDone||xoBoard[i])return;xoBoard[i]='X';const result=xoResult(xoBoard);if(result){xoFinish(result);return;}xoPaint();xoStatus.textContent='Sambhu is making a move…';xoCells.forEach(c=>c.disabled=true);setTimeout(xoComputer,280);}));
+document.getElementById('xo-reset').addEventListener('click',resetXO);
+
+/* Game 2: thirty-question bank, five random questions per attempt. */
+const questionBank=[
+{q:"What should a strong headline do first?",o:["Explain every detail","Earn the next second of attention","Use the biggest word possible","Repeat the brand name"],a:1},
+{q:"What is a call to action?",o:["A clear prompt for the next step","A paragraph about the company","A legal disclaimer","A catchy rhyme"],a:0},
+{q:"What does A/B testing compare?",o:["Two audiences' birthdays","Two versions to see which performs better","Two unrelated campaigns","The same ad twice"],a:1},
+{q:"What is the purpose of a subject line?",o:["To summarise the entire email","To get the email opened","To add a slogan","To replace the email body"],a:1},
+{q:"Which is the clearest call to action?",o:["Know more maybe","Click here if you wish","Shop the collection","A world of possibilities"],a:2},
+{q:"What does tone of voice help establish?",o:["A brand's personality in communication","The font size","The campaign budget","The posting schedule"],a:0},
+{q:"What is a proof point in advertising?",o:["A decorative visual","Evidence supporting a claim","A catchy opening line","A hashtag"],a:1},
+{q:"What is the main job of a landing page headline?",o:["Welcome everyone","Match the visitor's intent and make the offer clear","List all company awards","Repeat the navigation"],a:1},
+{q:"What does conversion rate measure?",o:["How many people saw a colour","The share of visitors who complete a desired action","How long a headline is","The number of words in an ad"],a:1},
+{q:"What makes microcopy useful?",o:["It guides people through small moments in a product","It fills empty space","It uses complicated language","It replaces customer support"],a:0},
+{q:"What is a brand voice?",o:["A voiceover artist","A consistent way a brand expresses itself","A campaign jingle","A customer review"],a:1},
+{q:"What should a good push notification respect?",o:["The reader's time and context","The maximum possible word count","The writer's favourite phrase","The number of emojis"],a:0},
+{q:"What is a content brief for?",o:["Giving direction, audience, objective and constraints","Choosing lunch","Approving payroll","Replacing research"],a:0},
+{q:"What is the best reason to edit a sentence?",o:["To make it longer","To make it clearer and more effective","To add more adjectives","To sound more academic"],a:1},
+{q:"What is a value proposition?",o:["A list of internal team members","The main benefit and reason to choose an offering","A brand colour palette","A social media calendar"],a:1},
+{q:"What does SEO stand for?",o:["Search Engine Optimisation","Social Engagement Output","Search Editorial Order","Site Experience Option"],a:0},
+{q:"What is an audience insight?",o:["A random assumption","A useful understanding of what motivates or matters to people","A list of demographics only","A competitor's tagline"],a:1},
+{q:"Why use active voice?",o:["It often makes the sentence more direct and clear","It always sounds formal","It increases word count","It hides the subject"],a:0},
+{q:"What is a campaign hook?",o:["The opening idea that catches attention","The final legal line","A product SKU","A media budget"],a:0},
+{q:"What does CRM usually stand for in marketing?",o:["Customer Relationship Management","Creative Response Method","Campaign Reach Model","Customer Revenue Metric"],a:0},
+{q:"What is a content pillar?",o:["A recurring theme that organises content","A typeface","A paid media placement","A headline punctuation mark"],a:0},
+{q:"What is the purpose of a subheading?",o:["To break up content and guide scanning","To repeat the title exactly","To hide key information","To add a second logo"],a:0},
+{q:"Which metric is most directly about email opens?",o:["Open rate","Bounce rate","Cost per click","Average order value"],a:0},
+{q:"What is localisation?",o:["Adapting content for a specific language and cultural context","Translating every word literally","Changing only the currency symbol","Removing all humour"],a:0},
+{q:"What is a USP?",o:["Unique Selling Proposition","User Search Pattern","Universal Story Principle","Useful Social Post"],a:0},
+{q:"What does a creative concept provide?",o:["A central idea that holds the execution together","A list of file names","A fixed media spend","A legal approval"],a:0},
+{q:"What is readability?",o:["How easily a reader can understand and move through text","How colourful a page is","How many fonts are used","How long the URL is"],a:0},
+{q:"Why is audience segmentation useful?",o:["It helps tailor messages to different groups","It makes every message identical","It removes the need for strategy","It guarantees virality"],a:0},
+{q:"What is a testimonial?",o:["A customer's statement about an experience","A product specification","A headline format","A media plan"],a:0},
+{q:"What should a good translation preserve?",o:["Meaning, intent and naturalness in the target language","Every source-language word order","Only the punctuation","The same number of syllables"],a:0}
+];
+let quizSet=[],quizIndex=0,quizScore=0,quizAnswered=false;
+function resetQuizIntro(){document.getElementById('quiz-start-panel').hidden=false;document.getElementById('quiz-play').hidden=true;document.getElementById('quiz-result').hidden=true;}
+function startQuiz(){quizSet=[...questionBank].sort(()=>Math.random()-.5).slice(0,5);quizIndex=0;quizScore=0;document.getElementById('quiz-start-panel').hidden=true;document.getElementById('quiz-result').hidden=true;document.getElementById('quiz-play').hidden=false;showQuizQuestion();}
+function showQuizQuestion(){
+ quizAnswered=false;const item=quizSet[quizIndex];document.getElementById('quiz-progress-label').textContent=`QUESTION ${quizIndex+1} OF 5`;document.getElementById('quiz-score-label').textContent=`SCORE ${quizScore}`;document.getElementById('quiz-progress-fill').style.width=`${quizIndex/5*100}%`;document.getElementById('quiz-question').textContent=item.q;document.getElementById('quiz-feedback').textContent='';document.getElementById('quiz-next').hidden=true;
+ const box=document.getElementById('quiz-options');box.innerHTML='';item.o.forEach((option,i)=>{const b=document.createElement('button');b.className='quiz-option';b.type='button';b.textContent=option;b.addEventListener('click',()=>answerQuiz(i,b));box.appendChild(b);});
+}
+function answerQuiz(choice,button){
+ if(quizAnswered)return;quizAnswered=true;const item=quizSet[quizIndex];const opts=[...document.querySelectorAll('.quiz-option')];opts.forEach((b,i)=>{b.disabled=true;if(i===item.a)b.classList.add('correct');});if(choice===item.a){quizScore++;document.getElementById('quiz-feedback').textContent='Correct. Sambhu is mildly impressed.';}else{button.classList.add('wrong');document.getElementById('quiz-feedback').textContent=`Not quite. The answer was: ${item.o[item.a]}. Sambhu would like this noted.`;}
+ document.getElementById('quiz-score-label').textContent=`SCORE ${quizScore}`;document.getElementById('quiz-progress-fill').style.width=`${(quizIndex+1)/5*100}%`;document.getElementById('quiz-next').hidden=false;document.getElementById('quiz-next').textContent=quizIndex===4?'See my result ↗':'Next question ↗';
+}
+function nextQuiz(){if(!quizAnswered)return;if(quizIndex<4){quizIndex++;showQuizQuestion();}else{document.getElementById('quiz-play').hidden=true;const result=document.getElementById('quiz-result');result.hidden=false;const verdict=quizScore===5?"Five out of five. Are you sure you aren't secretly a copywriter?":quizScore>=3?"Not bad. Sambhu would consider interviewing you.": "A brave attempt. Perhaps hire Sambhu to help you prepare.";result.innerHTML=`<strong>You scored ${quizScore} out of 5.</strong><br>${verdict}<br><button class="game-primary" id="quiz-retry" type="button">Try another five ↗</button>`;document.getElementById('quiz-retry').addEventListener('click',startQuiz);}}
+document.getElementById('quiz-start').addEventListener('click',startQuiz);document.getElementById('quiz-next').addEventListener('click',nextQuiz);
+
+/* Game 3: count the letter A in the rendered portfolio copy, excluding the games overlay. */
+function getWebsiteACount(){
+ const clone=document.querySelector('main').cloneNode(true);
+ clone.querySelectorAll('script,style,button,.games-overlay,[data-open-games]').forEach(n=>n.remove());
+ const text=(clone.innerText||clone.textContent||'').toLowerCase();
+ return (text.match(/a/g)||[]).length;
+}
+let aCount=getWebsiteACount();
+function resetCountGame(){document.getElementById('a-guess').value='';document.getElementById('a-feedback').textContent='';document.getElementById('scratch-prize').hidden=true;document.getElementById('scratch-reward').hidden=true;document.getElementById('scratch-cover').hidden=false;}
+document.getElementById('a-submit').addEventListener('click',()=>{
+ const field=document.getElementById('a-guess');const raw=field.value.trim();const feedback=document.getElementById('a-feedback');
+ if(!/^\d+$/.test(raw)){feedback.textContent="Just numerals, please. Even the A’s have standards.";return;}
+ const guess=Number(raw);const difference=Math.abs(guess-aCount);
+ if(guess===aCount){feedback.textContent='Exactly right. That level of attention deserves the direct line.';document.getElementById('scratch-prize').dataset.prize='phone';}
+ else if(difference<=10){feedback.textContent='Close enough. You have earned a little gift. Scratch to reveal.';document.getElementById('scratch-prize').dataset.prize='email';}
+ else{feedback.textContent="Not quite. The A’s are keeping their secrets. Have another guess.";return;}
+ document.getElementById('scratch-prize').hidden=false;
 });
-xoxoPaint();
+document.getElementById('scratch-reveal').addEventListener('click',()=>{
+ const reward=document.getElementById('scratch-reward');const cover=document.getElementById('scratch-cover');const prize=document.getElementById('scratch-prize').dataset.prize;
+ cover.hidden=true;reward.hidden=false;
+ if(prize==='phone'){const encoded="KzkxNzk5NDExOTk5Mw==";const phone=atob(encoded);reward.innerHTML='You found the exact number. Here is Sambhu’s number:<br><strong>'+phone+'</strong>';}
+ else{reward.innerHTML='You have won Sambhu’s email:<br><strong><a href="mailto:narayanverse@gmail.com">narayanverse@gmail.com</a></strong><br><small>Use it wisely. Preferably to offer him a job.</small>';}
+});
 
 </script>
 </body>
