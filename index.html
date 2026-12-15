@@ -10,13 +10,19 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
+
+@font-face{
+ font-family:"Faraco Hand";
+ src:url("https://static.wfonts.com/data/2014/10/03/faraco-hand/Faraco%20Hand.woff") format("woff");
+ font-style:normal;font-weight:400;font-display:swap;
+}
 :root{
   --bg:#101714;--panel:#18221d;--panel2:#202c25;--text:#f1f2e9;--muted:#a5b0a5;
   --lime:#c8f169;--line:rgba(241,242,233,.13);--orange:#ff956b;--max:1160px;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:90px}
-body{background:var(--bg);color:var(--text);font-family:"DM Sans",sans-serif;line-height:1.6;overflow-x:hidden}
+body{background:var(--bg);color:var(--text);font-family:"Faraco Hand","Comic Sans MS",cursive;line-height:1.55;overflow-x:hidden}
 a{color:inherit;text-decoration:none}
 button{font:inherit}
 .wrap{width:min(var(--max),calc(100% - 64px));margin:auto}
@@ -85,7 +91,7 @@ h2{font:700 clamp(40px,5vw,65px)/1.03 Manrope,sans-serif;letter-spacing:-.065em;
 .tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}
 .tag{font-size:9px;color:#dbe5d5;border:1px solid var(--line);padding:5px 8px}
 .projects{background:var(--bg)}
-.project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.project-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
 .project{background:var(--panel);border:1px solid var(--line);padding:28px;min-height:300px;display:flex;flex-direction:column;transition:.25s}
 .project:hover{transform:translateY(-5px);border-color:rgba(200,241,105,.55)}
 .project-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:35px}
@@ -130,6 +136,8 @@ footer{padding:25px 0;background:var(--bg)}
 .footer-inner{display:flex;justify-content:space-between;gap:20px;color:var(--muted);font:9px "DM Mono",monospace;letter-spacing:.08em;text-transform:uppercase}
 .footer-inner a{color:var(--lime)}
 @media(max-width:850px){
+ .project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.project-grid .project:last-child{grid-column:1/-1}
+
  .hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr;gap:45px}
  .hero{min-height:auto;padding:145px 0 100px}
  .hero-card{min-height:270px;max-width:520px}
@@ -141,7 +149,7 @@ footer{padding:25px 0;background:var(--bg)}
  .skill:nth-last-child(-n+4){border-bottom:1px solid var(--line)}
  .skill:nth-last-child(-n+2){border-bottom:0}
 }
-@media(max-width:600px){
+@media(max-width:600px){.project-grid .project:last-child{grid-column:auto}
  .wrap{width:min(100% - 40px,var(--max))}
  header{height:68px}
  .menu-btn{display:block}
@@ -204,6 +212,28 @@ footer{padding:25px 0;background:var(--bg)}
 .video-note{font:10px "DM Mono",monospace;color:var(--muted);margin-top:18px;letter-spacing:.02em}
 @media(max-width:850px){.malayalam-ads .section-head{display:block}.malayalam-ads .section-intro{margin-top:18px;max-width:440px}}
 @media(max-width:700px){.malayalam-ads{padding:76px 0}.ad-video-grid{grid-template-columns:1fr}.ad-video-copy{padding:19px}.audio-toggle{right:10px;bottom:10px}}
+
+
+/* Handwritten typography throughout */
+*,*::before,*::after{font-family:"Faraco Hand","Comic Sans MS",cursive!important}
+body{font-size:17px;letter-spacing:.01em}
+.nav a,.eyebrow,.mono,.tag,.number,.meta,.work-date,.work-company,.project-type,.project-num,.project-link,.skill-no,.footer-inner,.btn,.card-index,.card-foot,.scroll-note,.video-note,.contact-meta p{letter-spacing:.035em}
+.hero h1{font-size:clamp(64px,8.6vw,112px);letter-spacing:-.045em;line-height:.94}
+h2{letter-spacing:-.035em}
+.project h3,.work-title,.hero-quote,.personal-note,.contact h2{letter-spacing:-.025em}
+p{line-height:1.65}
+
+
+/* Small pencil marks to make the page feel made by hand */
+.eyebrow:after{content:"";display:inline-block;width:34px;height:9px;margin-left:3px;opacity:.8;background:linear-gradient(174deg,transparent 42%,var(--lime) 44%,var(--lime) 51%,transparent 54%)}
+h2{position:relative;width:fit-content;max-width:100%}
+h2:after{content:"";position:absolute;left:2px;bottom:-9px;width:clamp(70px,12vw,145px);height:8px;opacity:.72;background:linear-gradient(178deg,transparent 38%,var(--lime) 41%,var(--lime) 48%,transparent 52%),linear-gradient(182deg,transparent 58%,var(--lime) 60%,var(--lime) 64%,transparent 67%)}
+.project:nth-child(odd) h3:after{content:"";display:block;width:72px;height:6px;margin-top:5px;background:linear-gradient(176deg,transparent 35%,var(--lime) 39%,var(--lime) 47%,transparent 52%);opacity:.65}
+.hand-edit{display:inline-flex;align-items:baseline;gap:.16em;flex-wrap:wrap}
+.hand-edit s{font-size:.72em;color:var(--muted);text-decoration-thickness:2px;text-decoration-color:var(--orange);transform:rotate(-4deg)}
+.hand-edit .rewrite{color:var(--lime);display:inline-block;transform:rotate(-2deg)}
+.hero-card:before{content:"";position:absolute;left:24px;top:48%;width:82px;height:13px;opacity:.5;background:linear-gradient(174deg,transparent 35%,var(--lime) 40%,var(--lime) 45%,transparent 50%),linear-gradient(184deg,transparent 58%,var(--lime) 62%,var(--lime) 66%,transparent 70%)}
+@media(max-width:600px){.hero h1{font-size:clamp(58px,15vw,88px)}}
 
 </style>
 </head>
@@ -282,18 +312,18 @@ footer{padding:25px 0;background:var(--bg)}
 
 <section class="projects" id="work">
  <div class="wrap">
-  <div class="section-head"><div><div class="eyebrow">Selected work & stories</div><h2>A few things<br>I've made.</h2></div><p class="section-intro">A selection of campaign writing, research, scripts and the occasional project that happened because I couldn't leave it alone.</p></div>
+  <div class="section-head"><div><div class="eyebrow">Selected work & stories</div><h2>A few <span class="hand-edit"><s>things</s><span class="rewrite">good things</span></span><br>I've made.</h2></div><p class="section-intro">A selection of campaign writing, research, scripts and the occasional project that happened because I couldn't leave it alone.</p></div>
   <div class="project-grid">
    
    <article class="project">
-    <div class="project-top"><span class="project-type">Research · Editorial</span><span class="project-num">02 / 05</span></div>
+    <div class="project-top"><span class="project-type">Research · Editorial</span><span class="project-num">02 / 04</span></div>
     <h3>From field conversations to a national byline.</h3>
     <p>Research and conversations in the field at the Centre for Migration Policy became the starting point for a co authored opinion piece on migrant money. It was published in The Economic Times with Prof. Bijulal M V.</p>
     <div class="tags"><span class="tag">Research</span><span class="tag">Opinion</span><span class="tag">Published</span></div>
     <a class="project-link" href="https://economictimes.indiatimes.com/opinion/et-commentary/view-wherever-whenever-migrant-money/articleshow/107467819.cms?from=mdr" target="_blank" rel="noopener">Read the article ↗</a>
    </article>
    <article class="project">
-    <div class="project-top"><span class="project-type">Scriptwriting · Presenting</span><span class="project-num">03 / 05</span></div>
+    <div class="project-top"><span class="project-type">Scriptwriting · Presenting</span><span class="project-num">03 / 04</span></div>
     <h3>Wrote it. Then presented it.</h3>
     <p>At Shoolini University, I wrote scripts for promotional videos and stepped in front of the camera to present them. A useful reminder that good communication doesn't stop at the page.</p>
     <div class="tags"><span class="tag">Script</span><span class="tag">On camera</span><span class="tag">Higher education</span></div>
@@ -303,15 +333,9 @@ footer{padding:25px 0;background:var(--bg)}
     </figure>
     <a class="project-link" href="https://www.youtube.com/watch?v=r2tOQcbF9is" target="_blank" rel="noopener">Watch the video ↗</a>
    </article>
+
    <article class="project">
-    <div class="project-top"><span class="project-type">Brand content · Video</span><span class="project-num">04 / 05</span></div>
-    <h3>On camera, again.</h3>
-    <p>At Nergy India, I helped create content for its experiential skill learning platform, @onemore.skill. That meant website and social content, short video scripts and, yes, making an appearance in a reel myself. Turns out, sometimes the person writing the script has to step in front of the camera too.</p>
-    <div class="tags"><span class="tag">Nergy India</span><span class="tag">Reels</span><span class="tag">Presenting</span></div>
-    <span class="project-link">Nergy India · @onemore.skill</span>
-   </article>
-   <article class="project">
-    <div class="project-top"><span class="project-type">Subtitling · Personal project</span><span class="project-num">05 / 05</span></div>
+    <div class="project-top"><span class="project-type">Subtitling · Personal project</span><span class="project-num">04 / 04</span></div>
     <h3>A hobby. Apparently.</h3>
     <p>I created English subtitles for the short film <em>Consent</em> because I liked the film and wanted its message to reach more people. A small, voluntary contribution to a story worth watching.</p>
     <div class="tags"><span class="tag">Subtitling</span><span class="tag">Short film</span></div>
