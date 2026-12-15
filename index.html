@@ -235,6 +235,41 @@ h2:after{content:"";position:absolute;left:2px;bottom:-9px;width:clamp(70px,12vw
 .hero-card:before{content:"";position:absolute;left:24px;top:48%;width:82px;height:13px;opacity:.5;background:linear-gradient(174deg,transparent 35%,var(--lime) 40%,var(--lime) 45%,transparent 50%),linear-gradient(184deg,transparent 58%,var(--lime) 62%,var(--lime) 66%,transparent 70%)}
 @media(max-width:600px){.hero h1{font-size:clamp(58px,15vw,88px)}}
 
+
+/* Less empty theatre, more useful content */
+.hero{min-height:0;padding:132px 0 62px}
+.hero-grid{grid-template-columns:minmax(0,1fr);gap:0}
+.hero-grid>div{max-width:850px}
+.hero-copy{max-width:720px}
+.actions{margin-top:24px}
+section{padding:76px 0}
+.section-head{margin-bottom:34px}
+.about-grid{gap:48px}
+.personal{gap:44px}
+.project{min-height:250px;padding:24px}
+.project-top{margin-bottom:24px}
+.work-item{gap:20px;padding:22px 0}
+.malayalam-ads{padding:76px 0}
+.xoxo-section{background:#141d18;padding:66px 0}
+.xoxo-layout{display:grid;grid-template-columns:1fr .85fr;gap:48px;align-items:center}
+.xoxo-intro h2{font-size:clamp(34px,4vw,54px);line-height:1.02;margin:14px 0 18px}
+.xoxo-intro h2 span{color:var(--lime)}
+.xoxo-intro p{max-width:470px;color:var(--muted);font-size:14px}
+.xoxo-aside{font-size:12px!important;margin-top:14px;color:var(--lime)!important}
+.xoxo-game{border:1px solid var(--line);padding:20px;background:rgba(255,255,255,.015)}
+.xoxo-top{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-bottom:16px;color:var(--muted);font-size:12px}
+.xoxo-score{font-size:10px;white-space:nowrap}
+.xoxo-score b{color:var(--lime);font-weight:400}
+.xoxo-board{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;max-width:360px;margin:auto}
+.xoxo-cell{aspect-ratio:1;border:1px solid var(--line);background:#101714;color:var(--lime);font:400 clamp(30px,5vw,48px) "Faraco Hand",cursive;cursor:pointer;transition:background .15s,transform .15s}
+.xoxo-cell:hover:enabled{background:#243128;transform:scale(.98)}
+.xoxo-cell:disabled{cursor:default}
+.xoxo-cell.o{color:var(--text)}
+.xoxo-reset{display:block;margin:16px 0 0 auto;border:1px solid var(--lime);background:transparent;color:var(--lime);padding:9px 14px;font:inherit;font-size:12px;cursor:pointer}
+.xoxo-reset:hover{background:var(--lime);color:#101714}
+@media(max-width:760px){.hero{padding:116px 0 48px}.xoxo-layout{grid-template-columns:1fr;gap:24px}.xoxo-game{max-width:440px;width:100%;margin:auto}.section-head{display:block}.section-intro{margin-top:16px}}
+@media(max-width:600px){section{padding:58px 0}.project-grid{grid-template-columns:1fr}.work-item{grid-template-columns:1fr;gap:8px}.project{min-height:0}}
+
 </style>
 </head>
 <body>
@@ -258,13 +293,7 @@ h2:after{content:"";position:absolute;left:2px;bottom:-9px;width:clamp(70px,12vw
    <p class="hero-copy">I'm Sambhunarayan, a content writer who enjoys making words work. I write for <strong>CRM, performance marketing, brand communication and storytelling.</strong> Give me a brief, a curious question or a stubborn sentence, and I’ll happily find a better way to say it.</p>
    <div class="actions"><a class="btn primary" href="#work">Explore selected work <span>↘</span></a><a class="btn" href="mailto:narayanverse@gmail.com">Start a conversation ↗</a></div>
   </div>
-  <aside class="hero-card">
-   <div class="card-index mono">A NOTE ON MY WORK / 001</div>
-   <div class="hero-quote">Good writing isn't just read. <em>It gets somewhere.</em></div>
-   <div class="card-foot">STRATEGY · CURIOSITY · CRAFT</div>
-  </aside>
  </div>
- <div class="scroll-note">Scroll to explore ↓</div>
 </section>
 
 <div class="ticker" aria-label="Areas of work"><div class="ticker-track">
@@ -395,6 +424,33 @@ h2:after{content:"";position:absolute;left:2px;bottom:-9px;width:clamp(70px,12vw
 </section>
 
 
+
+<section class="xoxo-section" id="xoxo">
+ <div class="wrap xoxo-layout">
+  <div class="xoxo-intro">
+   <div class="eyebrow">A tiny break from the portfolio</div>
+   <h2>Tired of reading<br>about someone<br><span>boasting?</span></h2>
+   <p>Fair enough. Give the self promotion a rest and play a round of XOXO instead. I promise this is the most competitive thing on this page.</p>
+   <p class="xoxo-aside">You are X. I am O. I have absolutely no professional advantage here.</p>
+  </div>
+  <div class="xoxo-game">
+   <div class="xoxo-top"><span id="xoxo-status" aria-live="polite">Your move. Pick a square.</span><span class="xoxo-score">YOU <b id="xoxo-you">0</b> · ME <b id="xoxo-me">0</b></span></div>
+   <div class="xoxo-board" role="group" aria-label="Tic tac toe board">
+    <button class="xoxo-cell" type="button" aria-label="Top left"></button>
+    <button class="xoxo-cell" type="button" aria-label="Top middle"></button>
+    <button class="xoxo-cell" type="button" aria-label="Top right"></button>
+    <button class="xoxo-cell" type="button" aria-label="Middle left"></button>
+    <button class="xoxo-cell" type="button" aria-label="Center"></button>
+    <button class="xoxo-cell" type="button" aria-label="Middle right"></button>
+    <button class="xoxo-cell" type="button" aria-label="Bottom left"></button>
+    <button class="xoxo-cell" type="button" aria-label="Bottom middle"></button>
+    <button class="xoxo-cell" type="button" aria-label="Bottom right"></button>
+   </div>
+   <button class="xoxo-reset" id="xoxo-reset" type="button">Play again ↗</button>
+  </div>
+ </div>
+</section>
+
 <section class="skills">
  <div class="wrap">
   <div class="section-head"><div><div class="eyebrow">What I bring to the table</div><h2>Different formats.<br>Same curiosity.</h2></div><p class="section-intro">From a notification that has half a second to catch someone’s eye to a story that needs days of careful research, I enjoy finding the right shape for the message.</p></div>
@@ -453,6 +509,58 @@ document.querySelectorAll('.ad-video-card').forEach((card)=>{
  });
  video.play().catch(()=>{});
 });
+
+
+const xoxoCells=[...document.querySelectorAll('.xoxo-cell')];
+const xoxoStatus=document.getElementById('xoxo-status');
+const xoxoReset=document.getElementById('xoxo-reset');
+const xoxoYou=document.getElementById('xoxo-you');
+const xoxoMe=document.getElementById('xoxo-me');
+let xoxoBoard=Array(9).fill('');
+let xoxoLocked=false;
+let xoxoScores={you:0,me:0};
+const xoxoWins=[[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]];
+function xoxoWinner(board){
+ for(const line of xoxoWins){const [a,b,c]=line;if(board[a]&&board[a]===board[b]&&board[b]===board[c])return board[a];}
+ return board.every(Boolean)?'draw':null;
+}
+function xoxoPaint(){
+ xoxoCells.forEach((cell,i)=>{cell.textContent=xoxoBoard[i];cell.classList.toggle('o',xoxoBoard[i]==='O');cell.disabled=!!xoxoBoard[i]||xoxoLocked;});
+}
+function xoxoFinish(result){
+ xoxoLocked=true;
+ if(result==='X'){xoxoScores.you++;xoxoStatus.textContent='You win. Please remain humble.';}
+ else if(result==='O'){xoxoScores.me++;xoxoStatus.textContent='I win. I will be unbearable about this.';}
+ else{xoxoStatus.textContent='A draw. We both talk too much.';}
+ xoxoYou.textContent=xoxoScores.you;xoxoMe.textContent=xoxoScores.me;xoxoPaint();
+}
+function xoxoComputerMove(){
+ const available=xoxoBoard.map((v,i)=>v?null:i).filter(v=>v!==null);
+ if(!available.length)return;
+ function findMove(mark){
+  for(const i of available){const test=[...xoxoBoard];test[i]=mark;if(xoxoWinner(test)===mark)return i;}
+  return null;
+ }
+ let move=findMove('O');
+ if(move===null)move=findMove('X');
+ if(move===null&&available.includes(4))move=4;
+ if(move===null)move=available[Math.floor(Math.random()*available.length)];
+ xoxoBoard[move]='O';
+ const result=xoxoWinner(xoxoBoard);
+ if(result)xoxoFinish(result);else{xoxoStatus.textContent='Your turn. Plot your revenge.';xoxoPaint();}
+}
+xoxoCells.forEach((cell,i)=>cell.addEventListener('click',()=>{
+ if(xoxoLocked||xoxoBoard[i])return;
+ xoxoBoard[i]='X';
+ const result=xoxoWinner(xoxoBoard);
+ if(result){xoxoFinish(result);return;}
+ xoxoLocked=true;xoxoPaint();xoxoStatus.textContent='Thinking of a comeback…';
+ window.setTimeout(()=>{xoxoLocked=false;xoxoComputerMove();},320);
+}));
+xoxoReset.addEventListener('click',()=>{
+ xoxoBoard=Array(9).fill('');xoxoLocked=false;xoxoStatus.textContent='Your move. Pick a square.';xoxoPaint();
+});
+xoxoPaint();
 
 </script>
 </body>
