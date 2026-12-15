@@ -331,6 +331,41 @@ section{padding:76px 0}
 .scratch-reward{font-size:20px;color:var(--lime);padding:15px;overflow-wrap:anywhere}
 @media(max-width:760px){.games-choice-grid{grid-template-columns:1fr}.game-choice{min-height:130px}.quiz-options{grid-template-columns:1fr}.game-invite{align-items:flex-start;flex-direction:column}.games-overlay{padding:10px}.games-window{max-height:94vh;padding:24px 18px}.games-window h2{font-size:32px}}
 
+
+/* Landing page doodles and tighter hero balance */
+.hero{overflow:hidden}
+.hero-grid{grid-template-columns:minmax(0,1.15fr) minmax(330px,.85fr);gap:34px}
+.hero-intro{position:relative;z-index:2}
+.hero h1{font-size:clamp(52px,6.3vw,88px);line-height:1.02;letter-spacing:-.065em}
+.hero h1 span{font-size:.72em;line-height:1.12;max-width:720px}
+.hero-doodle{min-height:500px;position:relative;display:flex;align-items:center;justify-content:center;color:var(--lime);isolation:isolate}
+.hero-doodle:before{content:"";position:absolute;width:min(90%,470px);aspect-ratio:1;border:1px solid rgba(200,241,105,.16);border-radius:48% 52% 58% 42%;transform:rotate(-12deg);z-index:-1}
+.hero-doodle:after{content:"";position:absolute;width:min(76%,390px);aspect-ratio:1;border:1px dashed rgba(200,241,105,.17);border-radius:50%;transform:rotate(17deg);z-index:-1}
+.doodle-art{width:100%;max-width:530px;overflow:visible;filter:drop-shadow(0 0 18px rgba(200,241,105,.08))}
+.doodle-note,.doodle-caption,.doodle-name{position:absolute;font-family:"Faraco Hand","Comic Sans MS",cursive;color:var(--muted);font-size:17px;line-height:1.25}
+.doodle-note{top:34px;left:7%;color:var(--lime);transform:rotate(-4deg)}
+.doodle-caption{font-size:16px}
+.caption-left{left:3%;bottom:82px;transform:rotate(-7deg)}
+.caption-right{right:4%;top:46%;transform:rotate(7deg)}
+.doodle-name{right:3%;bottom:25px;font-size:14px;opacity:.75;transform:rotate(-2deg)}
+.scribble{stroke-dasharray:5 4}
+@media(max-width:850px){
+ .hero{padding-top:130px;min-height:auto}
+ .hero-grid{grid-template-columns:1fr;gap:10px}
+ .hero-doodle{min-height:340px;margin-top:12px}
+ .doodle-art{max-width:390px}
+ .hero h1{font-size:clamp(48px,11vw,76px)}
+ .hero h1 span{font-size:.68em}
+ .doodle-note{top:8px;left:8%}
+ .caption-left{bottom:38px}
+ .doodle-name{bottom:4px}
+}
+@media(max-width:480px){
+ .hero-doodle{min-height:280px}
+ .doodle-caption{font-size:14px}
+ .doodle-name{font-size:12px}
+}
+
 </style>
 </head>
 <body>
@@ -348,12 +383,40 @@ section{padding:76px 0}
 <main>
 <section class="hero" id="home">
  <div class="wrap hero-grid">
-  <div>
+  <div class="hero-intro">
    <div class="eyebrow">Content writer · Research driven creative</div>
-   <h1>Words that<br>make people <span>move.</span></h1>
+   <h1>A writer.<br>A curious mind.<br><span>Usually overthinking a sentence.</span></h1>
    <p class="hero-copy">I'm Sambhunarayan, a content writer who enjoys making words work. I write for <strong>CRM, performance marketing, brand communication and storytelling.</strong> Give me a brief, a curious question or a stubborn sentence, and I’ll happily find a better way to say it.</p>
-   <div class="actions"><a class="btn primary" href="#work">Explore selected work <span>↘</span></a><a class="btn" href="mailto:narayanverse@gmail.com">Start a conversation ↗</a></div>
+   <div class="actions"><a class="btn primary" href="#about">Get to know me <span>↘</span></a><a class="btn" href="mailto:narayanverse@gmail.com">Start a conversation ↗</a></div>
   </div>
+  <aside class="hero-doodle" aria-label="A few things that make Sambhu, Sambhu">
+   <div class="doodle-note note-top">currently curious about</div>
+   <svg class="doodle-art" viewBox="0 0 560 510" role="img" aria-label="Hand drawn doodles of a notebook, pencil, coffee cup and light bulb">
+    <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+     <path class="scribble" d="M72 102 C118 70 192 77 223 112 C247 140 235 182 205 201 L93 204 C53 196 39 140 72 102Z" stroke-width="3"/>
+     <path d="M92 123 C119 108 171 108 199 130 M91 151 C123 137 170 139 202 155 M102 177 C129 168 164 168 190 180" stroke-width="2"/>
+     <path d="M319 67 L397 22 L426 69 L348 115 Z" stroke-width="3"/>
+     <path d="M397 22 L416 11 L444 57 L426 69 M319 67 L308 111 L348 115" stroke-width="3"/>
+     <path d="M308 111 L303 131 L323 121" stroke-width="2"/>
+     <path d="M337 257 C337 232 365 216 393 226 C421 236 426 271 407 290 L402 315 L357 315 L352 289 C342 280 337 270 337 257Z" stroke-width="3"/>
+     <path d="M359 327 L400 327 M364 339 L394 339 M374 350 L385 350" stroke-width="3"/>
+     <path d="M379 203 L379 184 M431 226 L446 213 M326 227 L311 214 M449 273 L469 278 M306 274 L288 278" stroke-width="3"/>
+     <path d="M87 302 C105 281 154 282 174 304 L167 363 C147 384 108 382 91 360Z" stroke-width="3"/>
+     <path d="M174 316 C206 303 211 350 171 348 M101 318 C122 329 146 329 164 318" stroke-width="3"/>
+     <path d="M95 392 C130 404 166 400 193 388" stroke-width="2"/>
+     <path d="M230 389 C258 367 283 367 305 383 C326 399 347 399 370 385" stroke-width="2" stroke-dasharray="3 9"/>
+     <path d="M449 377 C468 360 494 359 511 377 M450 390 C474 377 496 379 516 394" stroke-width="2"/>
+    </g>
+    <g fill="currentColor" class="doodle-stars">
+     <path d="M255 183 l5 14 14 5 -14 5 -5 14 -5 -14 -14 -5 14 -5Z"/>
+     <path d="M473 125 l4 11 11 4 -11 4 -4 11 -4 -11 -11 -4 11 -4Z"/>
+     <circle cx="263" cy="300" r="4"/><circle cx="47" cy="246" r="3"/><circle cx="477" cy="326" r="3"/>
+    </g>
+   </svg>
+   <div class="doodle-caption caption-left">ideas, drafts<br>and one more edit</div>
+   <div class="doodle-caption caption-right">coffee helps ☺</div>
+   <div class="doodle-name">Sambhu's little corner of the internet</div>
+  </aside>
  </div>
 </section>
 
